@@ -1,0 +1,21 @@
+{% load static %}
+<!DOCtype html>
+<html>
+    <head>
+        <title>
+            Online Bookstore
+        </title>
+        <link rel="stylesheet" href="{% static 'styles.css' %}">
+
+    </head>
+    <body>
+        <header>
+            <h1> 📚Online Bookstore </h1>
+        </header>
+        <nav>
+            <a href="/">Home</a> | <a href="/cart/">cart</a>" | <a href="/analytics">Analytics </a>
+
+        </nav>
+        <main>{% block content %}{% endblock %}</main>
+    </body>
+</html>
